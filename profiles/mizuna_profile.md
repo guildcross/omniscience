@@ -6,7 +6,7 @@ Saved 10 Dec 2026. Based on the quest text (parts 1-4). Ages are never stated; t
 - Tall, slim and athletic. Bleach-white blonde hair, large amber/golden eyes, diluted Japanese features, flawless face.
 - Gigantomastia (medical): very large bust that grows during the story, tiny waist, large round rear. Needs mammogram checks.
 - Usually deadpan expression. Snaps her fingers when anxious.
-- Estimates (not in the text; my interpretation): height ~172-175 cm; bust ~120-125 cm, waist ~52-55 cm, hips ~94-98 cm.
+- Estimates (not in the text; my interpretation): height ~172-175 cm; bust ~135-145 cm at introduction, ~150+ cm after the growth in part 4 (Ichika is then only "barely bustier"); waist ~46-50 cm ("needle waist", a pinky-sized "world record"); hips ~100-105 cm ("bubble booty", but a top-heavy "wineglass" shape).
 - Attractiveness: described as "mind-bogglingly gorgeous"; cool, doll-like, almost unreal.
 
 ## Psychology
